@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DON PAÑO - Artículos de limpieza al por mayor y menor. Trapos, rejillas, escobas y más.">
+    <title>DON PAÑO - Artículos de limpieza</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <img class="imagen-logo" src="./imagen/logo.png" alt="logo">
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <nav class="nav-desktop" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Mobile Hamburger Button -->
+            <button class="hamburger" 
+                    aria-label="Menú" 
+                    aria-expanded="false" 
+                    aria-controls="mobile-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-overlay" id="mobile-overlay"></div>
+
+    <!-- Mobile Menu Panel -->
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Menú móvil">
+        <div class="mobile-menu-section">
+            <h3 class="mobile-menu-title">Navegación</h3>
+            <ul class="mobile-nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+        
+        <div class="mobile-menu-divider"></div>
+        
+        <div class="mobile-menu-section">
+            <h3 class="mobile-menu-title">Explorar Categorías</h3>
+            <ul class="mobile-categories">
+                <!-- Categories will be loaded here by JS -->
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Banner Section -->
+    <section class="banner">
+        <div class="banner-content">
+            <i class="fas fa-money-bill-wave"></i>
+            <span>Ventas por mayor y menor</span>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Sidebar -->
+        <aside class="sidebar" aria-label="Categorías">
+            <nav class="sidebar-nav">
+                <button class="category-btn active" data-category="todos">
+                    Todos los productos
+                </button>
+                <button class="category-btn" data-category="rejillas-panos">
+                    Rejillas y paños
+                </button>
+                <button class="category-btn" data-category="trapos-piso">
+                    Trapos de piso
+                </button>
+                <button class="category-btn" data-category="escobas-cepillos">
+                    Escobas y cepillos
+                </button>
+                <button class="category-btn" data-category="secadores-sopapas">
+                    Secadores y sopapas
+                </button>
+                <button class="category-btn" data-category="esponjas">
+                    Esponjas
+                </button>
+                <button class="category-btn" data-category="bolsas">
+                    Bolsas
+                </button>
+                <button class="category-btn" data-category="cabos">
+                    Cabos
+                </button>
+                <button class="category-btn" data-category="descartables">
+                    Descartables p/cocina
+                </button>
+                <button class="category-btn" data-category="plumeros">
+                    Plumeros
+                </button>
+                <button class="category-btn" data-category="palas">
+                    Palas
+                </button>
+                <button class="category-btn" data-category="varios">
+                    Varios
+                </button>
+            </nav>
+        </aside>
+
+        <!-- Products Section -->
+        <section class="products-section" id="productos">
+            <!-- Products Header -->
+            <div class="products-header">
+                <h2 class="section-title" id="category-title">Todos los productos</h2>
+                
+                <!-- Search Bar -->
+                <div class="search-container">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="search" 
+                           id="search-input" 
+                           class="search-input" 
+                           placeholder="Buscar productos..."
+                           aria-label="Buscar productos">
+                </div>
+                
+                <!-- View Toggle Buttons -->
+                <div class="view-toggle" role="group" aria-label="Cambiar vista">
+                    <button class="view-btn " 
+                            data-view="list" 
+                            aria-label="Vista lista"
+                            title="Vista lista">
+                        <i class="fas fa-list"></i>
+                    </button>
+                    <button class="view-btn active" 
+                            data-view="grid-medium" 
+                            aria-label="Vista cuadrícula mediana"
+                            title="Iconos medianos">
+                        <i class="fas fa-th"></i>
+                    </button>
+                    <button class="view-btn" 
+                            data-view="grid-large" 
+                            aria-label="Vista cuadrícula grande"
+                            title="Iconos grandes">
+                        <i class="fas fa-th-large"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid view-grid-medium" id="products-grid">
+                <!-- Products will be loaded here by JavaScript -->
+            </div>
+
+            <!-- No Results Message -->
+            <div class="no-results" id="no-results" style="display: none;">
+                <i class="fas fa-search"></i>
+                <p>No se encontraron productos que coincidan con tu búsqueda.</p>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination" id="pagination">
+                <button class="pagination-btn pagination-prev" aria-label="Página anterior">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="pagination-numbers" id="pagination-numbers">
+                    <!-- Page numbers will be loaded here by JS -->
+                </div>
+                <button class="pagination-btn pagination-next" aria-label="Página siguiente">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+    </main>
+    <section class="banner">
+        <div class="banner-content">
+            <span>Los precios pueden tener modificaciones sin previo aviso</span>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <footer class="contact-section" id="contacto">
+        <div class="contact-container">
+            <h2>Contacto</h2>
+            <div class="contact-content">
+                
+                <!-- Map -->
+                <div class="contact-map">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3282.568396323674!2d-58.53676902347209!3d-34.64029205942468!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcc7e555555555%3A0x5555555555555555!2sCnel.%20Ram%C3%B3n%20L.%20Falc%C3%B3n%203223%2C%20B1702%20Ciudadela%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1700000000000!5m2!1ses!2sar" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Ubicación de DON PAÑO">
+                    </iframe>
+                </div>
+
+                <!-- Contact Info-->
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <p>Cnel. Ramón L. Falcón 3223,</p>
+                            <p>B1702CIE Ciudadela,</p>
+                            <p>Provincia de Buenos Aires</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <p>Lunes a viernes 9 a 17 hs.</p>
+                            <p>Sábados 9 a 14 hs.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>donpaño@gmail.com</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <p>whatsapp: 541112345678 (Solo mensajes)</p>
+                    </div>
+                    
+                    <div class="contact-social">
+                        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/541112345678" target="_blank" rel="noopener" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            
+            <!-- Contact Form -->
+            <form class="contact-form" id="contact-form">
+                <input type="text" 
+                        placeholder="Nombre" 
+                        required 
+                        aria-label="Nombre">
+                <input type="email" 
+                        placeholder="Email" 
+                        required 
+                        aria-label="Email">
+                <textarea placeholder="Deje un mensaje" 
+                            rows="4" 
+                            required 
+                            aria-label="Mensaje"></textarea>
+                <button type="submit" class="submit-btn">Enviar</button>
+            </form>
+            </div>
+        </div>
+        <div class="copyright-bar">
+        <p>© 2026 Don Paño - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/541112345678?text=Hola,%20me%20interesa%20consultar%20sobre%20sus%20productos" 
+       class="whatsapp-float" 
+       target="_blank" 
+       rel="noopener"
+       aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">¿Necesitas ayuda?</span>
+    </a>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

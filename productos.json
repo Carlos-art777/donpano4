@@ -1,0 +1,1354 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Rejilla doble de cocina",
+      "descripcion": "Rejilla para limpieza general, resistente y duradera.",
+      "precio": 7500,
+      "imagen": "./imagen/textil/rejilla_cocina.png",
+      "categoria": "rejillas-panos",
+      "unidades": "x12 unidades",
+      "oferta": true
+    },
+    {
+      "id": 2,
+      "nombre": "Paño multiuso",
+      "descripcion": "Paño tipo ballerina para cocina.",
+      "precio": 4500,
+      "imagen": "./imagen/textil/pano_plasser.webp",
+      "categoria": "rejillas-panos",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 3,
+      "nombre": "Paño Estampado",
+      "descripcion": "Paño multiuso estampado de excelente calidad.",
+      "precio": 11200,
+      "imagen": "./imagen/textil/pano_mcpussy.jpg",
+      "categoria": "rejillas-panos",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 4,
+      "nombre": "Franela mediana",
+      "descripcion": "Paño franela 100% algodon 40x50 cm. aprox.",
+      "precio": 13800,
+      "imagen": "./imagen/textil/franela.webp",
+      "categoria": "rejillas-panos",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 5,
+      "nombre": "Franela Grande",
+      "descripcion": "Paño franela 100% algodon 50x60 cm. aprox.",
+      "precio": 16500,
+      "imagen": "./imagen/textil/franela.webp",
+      "categoria": "rejillas-panos",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 6,
+      "nombre": "Rejilla para auto",
+      "descripcion": "Rejilla para auto 100% algodon 36x52 cm aprox.",
+      "precio": 23000,
+      "imagen": "./imagen/textil/rejilla_auto.png",
+      "categoria": "rejillas-panos",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 7,
+      "nombre": "Rejilla de lavadero",
+      "descripcion": "Rejilla triple para lavadero 100% algodon 50x60 aprox.",
+      "precio": 30000,
+      "imagen": "./imagen/textil/rejilla_lavadero.png",
+      "categoria": "rejillas-panos",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 8,
+      "nombre": "Repasador de Toalla",
+      "descripcion": "Repasador de algodon tipo toalla 42x60 cm aprox.",
+      "precio": 26500,
+      "imagen": "./imagen/textil/repasador_toalla.jpg",
+      "categoria": "rejillas-panos",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 9,
+      "nombre": "Repasador nido",
+      "descripcion": "Repasador de microfibra tipo nido de abeja 40x58cm aprox.",
+      "precio": 8000,
+      "imagen": "./imagen/textil/repasador_nido.png",
+      "categoria": "rejillas-panos",
+      "unidades": "x12 unidades",
+      "oferta": true
+    },
+    {
+      "id": 10,
+      "nombre": "Repasador microfibra",
+      "descripcion": "repasador tipo toalla de microfibra 40x60 aprox.",
+      "precio": 16000,
+      "imagen": "./imagen/textil/repasador_micro.png",
+      "categoria": "rejillas-panos",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 11,
+      "nombre": "Paño rayado",
+      "descripcion": "Paño multiuso de microfibra de excelente calidad.",
+      "precio": 2500,
+      "imagen": "./imagen/textil/pano_rayado1.png",
+      "categoria": "rejillas-panos",
+      "unidades": "x5 unidades",
+      "oferta": false
+    },
+    {
+      "id": 12,
+      "nombre": "Paño microfibra",
+      "descripcion": "Paño de microfibra multiuso",
+      "precio": 2500,
+      "imagen": "./imagen/textil/pano_micro.png",
+      "categoria": "rejillas-panos",
+      "unidades": "x5 unidades",
+      "oferta": false
+    },
+    {
+      "id": 13,
+      "nombre": "Paño para piso",
+      "descripcion": "Paño tipo ballerina para piso 50x60 aprox.",
+      "precio": 14000,
+      "imagen": "./imagen/textil/pano_piso.png",
+      "categoria": "rejillas-panos",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 14,
+      "nombre": "Paño rayado",
+      "descripcion": "Paño multiuso de microfibra de excelente calidad.",
+      "precio": 2500,
+      "imagen": "./imagen/textil/pano_rayado2.png",
+      "categoria": "rejillas-panos",
+      "unidades": "x5 unidades",
+      "oferta": false
+    },
+    {
+      "id": 15,
+      "nombre": "Trapo Julieta",
+      "descripcion": "Trapo de piso costurado 50x60 aprox.",
+      "precio": 7500,
+      "imagen": "./imagen/textil/trapo_julieta.jpeg",
+      "categoria": "trapos-piso",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 16,
+      "nombre": "Trapo rayado",
+      "descripcion": "Trapo de piso textil Dome tejido 50x60 cm aprox.",
+      "precio": 13000,
+      "imagen": "./imagen/textil/trapo_rayado.webp",
+      "categoria": "trapos-piso",
+      "unidades": "X12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 17,
+      "nombre": "Trapo gris",
+      "descripcion": "Trapo de piso textil Dome tejido 50x60 cm aprox.",
+      "precio": 13000,
+      "imagen": "./imagen/textil/trapo_gris.webp",
+      "categoria": "trapos-piso",
+      "unidades": "X12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 18,
+      "nombre": "Trapo blanco",
+      "descripcion": "Trapo de piso textil Dome tejido 50x60 cm aprox.",
+      "precio": 13000,
+      "imagen": "./imagen/textil/trapo_blanco.webp",
+      "categoria": "trapos-piso",
+      "unidades": "X12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 19,
+      "nombre": "Trapo nido de abeja",
+      "descripcion": "Trapo de piso textil Dome tejido 50x60 cm aprox.",
+      "precio": 14000,
+      "imagen": "./imagen/textil/trapo_nido.webp",
+      "categoria": "trapos-piso",
+      "unidades": "X12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 20,
+      "nombre": "Trapo consorcio blanco",
+      "descripcion": "Trapo de piso de consorcio 60x70cm aprox.",
+      "precio": 18000,
+      "imagen": "./imagen/textil/consorcio_blanco.png",
+      "categoria": "trapos-piso",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 21,
+      "nombre": "Trapo consorcio gris",
+      "descripcion": "Trapo de piso de consorcio 60x70cm aprox.",
+      "precio": 18000,
+      "imagen": "./imagen/textil/consorcio_gris.png",
+      "categoria": "trapos-piso",
+      "unidades": "X12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 22,
+      "nombre": "Escobillon Andrea",
+      "descripcion": "Escobillon en pvc de 6 hileras",
+      "precio": 20500,
+      "imagen": "./imagen/cepilleria/andrea.png",
+      "categoria": "escobas-cepillos",
+      "unidades": "X12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 23,
+      "nombre": "Escobillon Gumer",
+      "descripcion": "Escobillon tipo gondola en pvc de 6 hileras",
+      "precio": 20500,
+      "imagen": "./imagen/cepilleria/gumer.png",
+      "categoria": "escobas-cepillos",
+      "unidades": "X12 unidades",
+      "oferta": true
+    },
+    {
+      "id": 24,
+      "nombre": "Escobillon Fede",
+      "descripcion": "Escobillon en pvc de 6 hileras reforzado",
+      "precio": 22500,
+      "imagen": "./imagen/cepilleria/fede.png",
+      "categoria": "escobas-cepillos",
+      "unidades": "X12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 25,
+      "nombre": "Escobillon Gigante",
+      "descripcion": "Escobillon en pvc de 6 hileras reforzado",
+      "precio": 24500,
+      "imagen": "./imagen/cepilleria/gigante.png",
+      "categoria": "escobas-cepillos",
+      "unidades": "x12 unidades",
+      "oferta": true
+    },
+    {
+      "id": 26,
+      "nombre": "Escobillon Gal-das",
+      "descripcion": "Escobillon laquedo en pvc de alta calidad",
+      "precio": 29500,
+      "imagen": "./imagen/cepilleria/laqueado.png",
+      "categoria": "escobas-cepillos",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 27,
+      "nombre": "Escobillon barretodo",
+      "descripcion": "Escobillon exterior de fibras duras marca samantha",
+      "precio": 4500,
+      "imagen": "./imagen/cepilleria/escobillon_barretodo.jpeg",
+      "categoria": "escobas-cepillos",
+      "unidades": "x unidad",
+      "oferta": true
+    },
+    {
+      "id": 28,
+      "nombre": "Escoba rustica",
+      "descripcion": "Escoba con cerdas resistentes para exterior.",
+      "precio": 3200,
+      "imagen": "./imagen/cepilleria/escoba_rustica.jpeg",
+      "categoria": "escobas-cepillos",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 29,
+      "nombre": "Escoba rinconera",
+      "descripcion": "Escoba de fibras resistentes",
+      "precio": 4500,
+      "imagen": "./imagen/cepilleria/rinconera.jpeg",
+      "categoria": "escobas-cepillos",
+      "unidades": "unidad",
+      "oferta": true
+    },
+    {
+      "id": 30,
+      "nombre": "Escoba curva",
+      "descripcion": "Escoba con cerdas resistentes para exterior.",
+      "precio": 3500,
+      "imagen": "./imagen/cepilleria/escoba_curva.png",
+      "categoria": "escobas-cepillos",
+      "unidades": "unidad",
+      "oferta": false
+    },
+    {
+      "id": 31,
+      "nombre": "Escoba angular",
+      "descripcion": "Escoba de fibra ideal para zonas estrechas",
+      "precio": 4000,
+      "imagen": "./imagen/cepilleria/escoba_angular.png",
+      "categoria": "escobas-cepillos",
+      "unidades": "unidad",
+      "oferta": true
+    },
+    {
+      "id": 32,
+      "nombre": "Cepillo de piso",
+      "descripcion": "cepillos de fibras duras cepy piso samantha",
+      "precio": 3900,
+      "imagen": "./imagen/cepilleria/cepillo_piso.jpeg",
+      "categoria": "escobas-cepillos",
+      "unidades": "unidad",
+      "oferta": false
+    },
+    {
+      "id": 33,
+      "nombre": "Escobilla de baño",
+      "descripcion": "Cepillo redondo limpia-inodoro",
+      "precio": 21000,
+      "imagen": "./imagen/cepilleria/escobilla_bano.png",
+      "categoria": "escobas-cepillos",
+      "unidades": "x 12 unidades",
+      "oferta": true
+    },
+    {
+      "id": 34,
+      "nombre": "Escobilla con base",
+      "descripcion": "Cepillo limpia-inodoro con base.",
+      "precio": 15000,
+      "imagen": "./imagen/cepilleria/escobilla_con_base.png",
+      "categoria": "escobas-cepillos",
+      "unidades": "x 6 unidad",
+      "oferta": false
+    },
+    {
+      "id": 35,
+      "nombre": "Cepillo lava-coche",
+      "descripcion": "Cepillo ergonomico de fibra suave para automovil",
+      "precio": 3000,
+      "imagen": "./imagen/cepilleria/cepillo_lavacoche.jpg",
+      "categoria": "escobas-cepillos",
+      "unidades": "unidad",
+      "oferta": true
+    },
+    {
+      "id": 36,
+      "nombre": "Cepillo lava-camion",
+      "descripcion": "Cepillo lavaomnibus de fibras suaves y rosca a 45°.",
+      "precio": 5000,
+      "imagen": "./imagen/cepilleria/cepillo_lavaomnibus.jpg",
+      "categoria": "escobas-cepillos",
+      "unidades": "unidad",
+      "oferta": false
+    },
+    {
+      "id": 37,
+      "nombre": "Cepillo para ropa",
+      "descripcion": "Cepillo con mango linea economica",
+      "precio": 14500,
+      "imagen": "./imagen/cepilleria/cepillo_ropa_eco1.jpeg",
+      "categoria": "escobas-cepillos",
+      "unidades": "x12 unidades",
+      "oferta": true
+    },
+    {
+      "id": 38,
+      "nombre": "Cepillo lavaropa",
+      "descripcion": "Cepillo para ropa de excelente calidad",
+      "precio": 20000,
+      "imagen": "./imagen/cepilleria/lavajeans.jpg",
+      "categoria": "escobas-cepillos",
+      "unidades": "X12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 39,
+      "nombre": "Cepillo parrillero",
+      "descripcion": "Cepillo de palmira resistente con cabo para parrillas",
+      "precio": 9500,
+      "imagen": "./imagen/cepilleria/cepillo_parrillero.jpg",
+      "categoria": "escobas-cepillos",
+      "unidades": "x unidad",
+      "oferta": true
+    },
+    {
+      "id": 40,
+      "nombre": "Escobillon barrendero",
+      "descripcion": "Escobillon barrendero profesional de cerdas reforzadas.",
+      "precio": 7800,
+      "imagen": "./imagen/cepilleria/barrendero.jpeg",
+      "categoria": "escobas-cepillos",
+      "unidades": "unidad",
+      "oferta": false
+    },
+    {
+      "id": 41,
+      "nombre": "Limpiatecho",
+      "descripcion": "Globo bochita limpiatechos",
+      "precio": 3500,
+      "imagen": "./imagen/cepilleria/limpiatecho1.jpeg",
+      "categoria": "escobas-cepillos",
+      "unidades": "unidad",
+      "oferta": true
+    },
+    {
+      "id": 42,
+      "nombre": "Cepillo para uñas",
+      "descripcion": "Cepillo de uñas simple con mango",
+      "precio": 6500,
+      "imagen": "./imagen/cepilleria/cepillo_unas.png",
+      "categoria": "escobas-cepillos",
+      "unidades": "x 6 unidades",
+      "oferta": false
+    },
+    {
+      "id": 43,
+      "nombre": "Barrehojas",
+      "descripcion": "Rastrillo barrehojas plastico",
+      "precio": 10500,
+      "imagen": "./imagen/cepilleria/barrehojas.png",
+      "categoria": "escobas-cepillos",
+      "unidades": "x 6 unidades",
+      "oferta": false
+    },
+    {
+      "id": 44,
+      "nombre": "Pasacera plastico",
+      "descripcion": "Pasacera plastico con rosca",
+      "precio": 1800,
+      "imagen": "./imagen/cepilleria/pasacera.png",
+      "categoria": "escobas-cepillos",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 45,
+      "nombre": "Limpiaespalda triple",
+      "descripcion": "Cepillo ergonómico con cerdas suaves.",
+      "precio": 3500,
+      "imagen": "./imagen/cepilleria/limpiaespalda_triple.png",
+      "categoria": "escobas-cepillos",
+      "unidades": "unidad",
+      "oferta": false
+    },
+    {
+      "id": 46,
+      "nombre": "limpiaespalda plastico",
+      "descripcion": "Pasacera plastico con rosca",
+      "precio": 2000,
+      "imagen": "./imagen/cepilleria/limpiaespalda_plastico.webp",
+      "categoria": "escobas-cepillos",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 47,
+      "nombre": "Limpiabotellas",
+      "descripcion": "Cepillo ergonómico con cerdas suaves.",
+      "precio": 2600,
+      "imagen": "./imagen/cepilleria/limpiabotella.webp",
+      "categoria": "escobas-cepillos",
+      "unidades": "unidad",
+      "oferta": false
+    },
+    {
+      "id": 48,
+      "nombre": "limpiamamaderas",
+      "descripcion": "Pasacera plastico con rosca",
+      "precio": 1200,
+      "imagen": "./imagen/cepilleria/limpiamamadera.webp",
+      "categoria": "escobas-cepillos",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 49,
+      "nombre": "Limpiabombillas",
+      "descripcion": "Cepillo ergonómico con cerdas suaves.",
+      "precio": 11000,
+      "imagen": "./imagen/cepilleria/limpiabombilla.webp",
+      "categoria": "escobas-cepillos",
+      "unidades": "unidad",
+      "oferta": false
+    },
+    {
+      "id": 50,
+      "nombre": "Secador rojo 30",
+      "descripcion": "Secador rojo de goma 30cm",
+      "precio": 15000,
+      "imagen": "./imagen/secadores/secador_rojo_30.webp",
+      "categoria": "secadores-sopapas",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 51,
+      "nombre": "Secador dilon 30",
+      "descripcion": "Secador dilon de goma blanco de 30cm.",
+      "precio": 5000,
+      "imagen": "./imagen/secadores/secador_blanco_30.jpg",
+      "categoria": "secadores-sopapas",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 52,
+      "nombre": "Secador fiorentina 30",
+      "descripcion": "Secador plastico de 30 cm",
+      "precio": 36500,
+      "imagen": "./imagen/secadores/secador_fiorentina_30.webp",
+      "categoria": "secadores-sopapas",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 53,
+      "nombre": "Secador duo 35",
+      "descripcion": "Secador plastico con doble goma ",
+      "precio":26500,
+      "imagen": "./imagen/secadores/secador_doblegoma35.jpg",
+      "categoria": "secadores-sopapas",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 54,
+      "nombre": "Secador negro 40",
+      "descripcion": "Secador de goma negro con alma de acero 40 cm.",
+      "precio": 15000,
+      "imagen": "./imagen/secadores/secador_negro_40.jpg",
+      "categoria": "secadores-sopapas",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 55,
+      "nombre": "Secador rojo 40",
+      "descripcion": "Secador de goma rojo con alma de acero 40 cm.",
+      "precio": 16000,
+      "imagen": "./imagen/secadores/secador_40_rojo.jpg",
+      "categoria": "secadores-sopapas",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 56,
+      "nombre": "Secador blanco 40",
+      "descripcion": "Secador dilon de goma blanco con alma de madera 40 cm.",
+      "precio": 58000,
+      "imagen": "./imagen/secadores/secador_blanco_40.jpg",
+      "categoria": "secadores-sopapas",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 57,
+      "nombre": "Secador doble economico 40",
+      "descripcion": "Secador doble goma eva economico 40cm.",
+      "precio": 16000,
+      "imagen": "./imagen/secadores/secador_doble_eco.jpeg",
+      "categoria": "secadores-sopapas",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 58,
+      "nombre": "Secador duo 41",
+      "descripcion": "Secador doble goma eva de 41 cm.",
+      "precio": 30900,
+      "imagen": "./imagen/secadores/secador_doblegoma41.jpg",
+      "categoria": "secadores-sopapas",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 59,
+      "nombre": "Secador fiorentina 40",
+      "descripcion": "Secador aquarapid de fiorentina de 40 cm",
+      "precio": 45000,
+      "imagen": "./imagen/secadores/secador_fiorentina_40.webp",
+      "categoria": "secadores-sopapas",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 60,
+      "nombre": "Secador negro 50",
+      "descripcion": "Secador de goma negro reforzado con acero de 50 cm.",
+      "precio": 3400,
+      "imagen": "./imagen/secadores/secador_negro_50.jpg",
+      "categoria": "secadores-sopapas",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 61,
+      "nombre": "Secador rojo 50",
+      "descripcion": "Secador de goma rojo reforzado con acero de 50 cm.",
+      "precio": 3800,
+      "imagen": "./imagen/secadores/secador_rojo_50.jpg",
+      "categoria": "secadores-sopapas",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 62,
+      "nombre": "Secador blanco 50",
+      "descripcion": "Secador dilon de goma blanco con alma de madera 50 cm.",
+      "precio": 7000,
+      "imagen": "./imagen/secadores/secador_blanco_50.jpg",
+      "categoria": "secadores-sopapas",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 63,
+      "nombre": "Secador metalico 80",
+      "descripcion": "Secador de chapa con goma 80cm.",
+      "precio": 14500,
+      "imagen": "./imagen/secadores/secador_chapa_80.jpg",
+      "categoria": "secadores-sopapas",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 64,
+      "nombre": "Secador metalico 100",
+      "descripcion": "Secador de chapa reforzado de 1 metro.",
+      "precio": 27000,
+      "imagen": "./imagen/secadores/secador_chapa_100.jpg",
+      "categoria": "secadores-sopapas",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 65,
+      "nombre": "Limpiavidrio plastico",
+      "descripcion": "Limpiavidrios de plastico de 30 cm.",
+      "precio": 3000,
+      "imagen": "./imagen/secadores/limpiavidrios.png",
+      "categoria": "secadores-sopapas",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 66,
+      "nombre": "Limpiavidrios metalico",
+      "descripcion": "Limpiavidrios profesional de chapa de 30 cm.",
+      "precio": 6500,
+      "imagen": "./imagen/secadores/limpiavidrio_metal.jpg",
+      "categoria": "secadores-sopapas",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 67,
+      "nombre": "Sopapa roja",
+      "descripcion": "Sopapa de goma roja",
+      "precio": 14000,
+      "imagen": "./imagen/secadores/sopapa_roja.jpg",
+      "categoria": "secadores-sopapas",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 68,
+      "nombre": "Sopapon",
+      "descripcion": "Sopapon de goma negro",
+      "precio": 20000,
+      "imagen": "./imagen/secadores/sopapon.jpeg",
+      "categoria": "secadores-sopapas",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 69,
+      "nombre": "Fibraesponja economica",
+      "descripcion": "Esponja lavaplatos verde y amarilla O.K.",
+      "precio": 6100,
+      "imagen": "./imagen/esponjas/fibraesponja_ok.png",
+      "categoria": "esponjas",
+      "unidades": "x24 unidades",
+      "oferta": false
+    },
+    {
+      "id": 70,
+      "nombre": "Fibraesponja acanalada",
+      "descripcion": "Esponja con lado verde y esponja amarilla y salvauñas",
+      "precio": 9200,
+      "imagen": "./imagen/esponjas/fibraesponja_acanalada.png",
+      "categoria": "esponjas",
+      "unidades": "x24 unidades",
+      "oferta": false
+    },
+    {
+      "id": 71,
+      "nombre": "Fibraesponja sanitaria",
+      "descripcion": "Esponja multiuso grande y resistente con salvauñas",
+      "precio": 6500,
+      "imagen": "./imagen/esponjas/esponja_sanitaria.png",
+      "categoria": "esponjas",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 72,
+      "nombre": "Esponja plus",
+      "descripcion": "Esponja plastica para superficies delicadas",
+      "precio": 7500,
+      "imagen": "./imagen/esponjas/esponja_plus.png",
+      "categoria": "esponjas",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 73,
+      "nombre": "Esponja jac",
+      "descripcion": "Esponja plastica simil metal para superficies delicadas",
+      "precio": 2000,
+      "imagen": "./imagen/esponjas/esponja_jac.png",
+      "categoria": "esponjas",
+      "unidades": "x4 unidades",
+      "oferta": false
+    },
+     {
+      "id": 74,
+      "nombre": "Esponja dorada chica",
+      "descripcion": "Esponja de bronce de 10 g",
+      "precio": 13000,
+      "imagen": "./imagen/esponjas/dorada_10.png",
+      "categoria": "esponjas",
+      "unidades": "x24 unidades",
+      "oferta": false
+    },
+    {
+      "id": 75,
+      "nombre": "Esponja inoxidable chica",
+      "descripcion": "Esponja de acero inoxidable de 15g",
+      "precio": 4500,
+      "imagen": "./imagen/esponjas/inoxi_15.png",
+      "categoria": "esponjas",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 76,
+      "nombre": "Esponja dorada grande",
+      "descripcion": "Esponja de bronce de 30 g",
+      "precio": 18500,
+      "imagen": "./imagen/esponjas/dorada_30.png",
+      "categoria": "esponjas",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 77,
+      "nombre": "Esponja inoxidable grande",
+      "descripcion": "Esponja de acero inoxidable de 30 g",
+      "precio": 9000,
+      "imagen": "./imagen/esponjas/inoxi_30.png",
+      "categoria": "esponjas",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 78,
+      "nombre": "Estropajo mediano",
+      "descripcion": "Estropajo de acero de 20g apto gastronomico",
+      "precio": 5200,
+      "imagen": "./imagen/esponjas/estropajo_mediano.png",
+      "categoria": "esponjas",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+     {
+      "id": 79,
+      "nombre": "Estropajo profesional",
+      "descripcion": "Estropajo de acero de 70g apto gastronomico",
+      "precio": 1500,
+      "imagen": "./imagen/esponjas/estropajo_70.png",
+      "categoria": "esponjas",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 80,
+      "nombre": "Fibra verde",
+      "descripcion": "Fibra verde abrasiva",
+      "precio": 2000,
+      "imagen": "./imagen/esponjas/fibra_verde.png",
+      "categoria": "esponjas",
+      "unidades": "x10 unidades",
+      "oferta": false
+    },
+    {
+      "id": 81,
+      "nombre": "Esponja baño chica",
+      "descripcion": "Esponja de baño chica.",
+      "precio": 4500,
+      "imagen": "./imagen/esponjas/esponja_baño_chica.png",
+      "categoria": "esponjas",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 82,
+      "nombre": "Esponja baño grande",
+      "descripcion": "Esponja de baño grande",
+      "precio": 8800,
+      "imagen": "./imagen/esponjas/esponja_baño.webp",
+      "categoria": "esponjas",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 83,
+      "nombre": "Esponja lavacoche",
+      "descripcion": "Esponja grande lavacoche con agarre ergonomico",
+      "precio": 1300,
+      "imagen": "./imagen/esponjas/esponja_lavacoche.png",
+      "categoria": "esponjas",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+     {
+      "id": 84,
+      "nombre": "Esponja vegetal",
+      "descripcion": "Esponja de baño vegetal de 27cm",
+      "precio": 2200,
+      "imagen": "./imagen/esponjas/esponja_vegetal.png",
+      "categoria": "esponjas",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 85,
+      "nombre": "Esponja pompon",
+      "descripcion": "Esponja de baño exfoliante, variedad de colores",
+      "precio": 2000,
+      "imagen": "./imagen/esponjas/esponja_exfoliante.jpeg",
+      "categoria": "esponjas",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 86,
+      "nombre": "Esponja doble cara",
+      "descripcion": "Esponja de un lado malla de bronce y del otro esponja amarilla.",
+      "precio": 1500,
+      "imagen": "./imagen/esponjas/doblecara.png",
+      "categoria": "esponjas",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 87,
+      "nombre": "Lana de acero",
+      "descripcion": "Lana de acero en rollitos de 10 unidades por paquete",
+      "precio": 14000,
+      "imagen": "./imagen/esponjas/lana_acero.jpg",
+      "categoria": "esponjas",
+      "unidades": "x25 paquetes",
+      "oferta": false
+    },
+    {
+      "id": 88,
+      "nombre": "Bolsas 45x60",
+      "descripcion": "Bolsas resistentes 45x60 cm. para residuos domésticos en paquetes de 10 unidades.",
+      "precio": 6200,
+      "imagen": "./imagen/bolsas/45x60.jpeg",
+      "categoria": "bolsas",
+      "unidades": "x10 paquetes",
+      "oferta": false
+    },
+    {
+      "id": 89,
+      "nombre": "Bolsas 50x70",
+      "descripcion": "Bolsas resistentes 50x70 cm para residuos domésticos en paquetes de 10 unidades.",
+      "precio": 7500,
+      "imagen": "./imagen/bolsas/50x70.jpeg",
+      "categoria": "bolsas",
+      "unidades": "x10 paquetes",
+      "oferta": false
+    },
+    {
+      "id": 90,
+      "nombre": "Bolsas 60x90",
+      "descripcion": "Bolsas reforzadas de consorcio 60x90 cm, en paquetes de 10 unidades.",
+      "precio": 13000,
+      "imagen": "./imagen/bolsas/60x90.jpeg",
+      "categoria": "bolsas",
+      "unidades": "x10 paquetes",
+      "oferta": false
+    },
+    {
+      "id": 91,
+      "nombre": "Bolsas 80x110",
+      "descripcion": "Bolsas de consorcio compactadoras reforzadas 80x110 cm, en paquetes de 10 unid..",
+      "precio": 11500,
+      "imagen": "./imagen/bolsas/80x110.jpeg",
+      "categoria": "bolsas",
+      "unidades": "x5 paquetes",
+      "oferta": false
+    },
+    {
+      "id": 92,
+      "nombre": "Cabos 1,20 m",
+      "descripcion": "Cabos de madera 1,20 m blancos con rosca de primera calidad",
+      "precio": 15000,
+      "imagen": "./imagen/cepilleria/cabos.jpg",
+      "categoria": "cabos",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 93,
+      "nombre": "Cabos de chapa",
+      "descripcion": "Cabos de chapa forrados de 1,20 m con rosca,",
+      "precio": 18000,
+      "imagen": "./imagen/cepilleria/cabo_chapa.jpeg",
+      "categoria": "cabos",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 94,
+      "nombre": "Cabo extensible",
+      "descripcion": "Cabo Samantha extensible hasta 2,50 m.",
+      "precio": 13500,
+      "imagen": "./imagen/cepilleria/cabo_extensible.jpeg",
+      "categoria": "cabos",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 95,
+      "nombre": "Cabo 1,50m",
+      "descripcion": "Cabo de madera 1,50m con rosca.",
+      "precio": 22000,
+      "imagen": "./imagen/cepilleria/cabo15.webp",
+      "categoria": "cabos",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 96,
+      "nombre": "Cabo barrendero",
+      "descripcion": "Cabo para escobillon barrendero con rosca.",
+      "precio": 2700,
+      "imagen": "./imagen/cepilleria/cabo_barrendero.jpg",
+      "categoria": "cabos",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 97,
+      "nombre": "Film hogareño",
+      "descripcion": "Rollo de film envolvente 15m aprox.",
+      "precio": 10200,
+      "imagen": "./imagen/descartables/film_hogar.jpeg",
+      "categoria": "descartables",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 98,
+      "nombre": "Aluminio hogareño",
+      "descripcion": "Rollo de papel aluminio 5m aprox.",
+      "precio": 11500,
+      "imagen": "./imagen/descartables/papel_aluminio.jpeg",
+      "categoria": "descartables",
+      "unidades": "X12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 99,
+      "nombre": "Manteca hogareño",
+      "descripcion": "Rollo de papel manteca 5m aprox.",
+      "precio": 14500,
+      "imagen": "./imagen/descartables/papel_manteca.jpeg",
+      "categoria": "descartables",
+      "unidades": "X12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 100,
+      "nombre": "Film 100m",
+      "descripcion": "Rollo de film envolvente de 38cm de ancho, 100m aprox.",
+      "precio": 5100,
+      "imagen": "./imagen/descartables/film_100_mts.jpeg",
+      "categoria": "descartables",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 101,
+      "nombre": "Aluminio 1/2 kg",
+      "descripcion": "Rollo de papel aluminio profesional de 1/2 kg",
+      "precio": 7300,
+      "imagen": "./imagen/descartables/aluminio_medio_kg.png",
+      "categoria": "descartables",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 102,
+      "nombre": "Bolzip mediana",
+      "descripcion": "Bolsas multiusos de 18x25 con cierre hermetico por 8 unid.",
+      "precio": 1500,
+      "imagen": "./imagen/descartables/bolsas-multiuso2.jpg",
+      "categoria": "descartables",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 103,
+      "nombre": "Bolzip grande",
+      "descripcion": "Bolsas multiusos de 25x35 con cierre hermetico por 5 unid.",
+      "precio": 1800,
+      "imagen": "./imagen/descartables/bolsas-multiuso2.jpg",
+      "categoria": "descartables",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 104,
+      "nombre": "Bolsa para Freezer",
+      "descripcion": "Bolsas para freezer grandes 30x40 cm por 10 unidades",
+      "precio": 15500,
+      "imagen": "./imagen/descartables/bolsa_freezer.jpg",
+      "categoria": "descartables",
+      "unidades": "x 12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 105,
+      "nombre": "Separadores de freezer",
+      "descripcion": "Separadores para freezer por 100 unidades",
+      "precio": 14500,
+      "imagen": "./imagen/descartables/separador_freezer.jpg",
+      "categoria": "descartables",
+      "unidades": "X12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 106,
+      "nombre": "Bolsas para horno",
+      "descripcion": "Bolsas para horno por 10 unidades",
+      "precio": 12000,
+      "imagen": "./imagen/descartables/bolsas_horno.jpeg",
+      "categoria": "descartables",
+      "unidades": "X12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 107,
+      "nombre": "Escarbadientes",
+      "descripcion": "Blister de 12 palilleros de 50 unidades",
+      "precio": 4500,
+      "imagen": "./imagen/descartables/palilleros.webp",
+      "categoria": "descartables",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 108,
+      "nombre": "Palitos brochette",
+      "descripcion": "Palillos para brochette por 50 unidades",
+      "precio": 10500,
+      "imagen": "./imagen/descartables/palitos_brochette.jpg",
+      "categoria": "descartables",
+      "unidades": "x 12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 109,
+      "nombre": "Plumero chico",
+      "descripcion": "Plumero de plumas naturales n° 24",
+      "precio": 12000,
+      "imagen": "./imagen/plumeros/plumero_chico.webp",
+      "categoria": "plumeros",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 110,
+      "nombre": "Plumero mediano",
+      "descripcion": "Plumero de plumas naturales n° 28",
+      "precio": 16000,
+      "imagen": "./imagen/plumeros/plumero_mediano.jpg",
+      "categoria": "plumeros",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 111,
+      "nombre": "Plumero grande",
+      "descripcion": "Plumero de plumas naturales n° 34",
+      "precio": 21000,
+      "imagen": "./imagen/plumeros/plumero_grande.jpg",
+      "categoria": "plumeros",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 112,
+      "nombre": "Plumero de lana",
+      "descripcion": "Plumero para auto multicolor de lana",
+      "precio": 4500,
+      "imagen": "./imagen/plumeros/plumero_lana.png",
+      "categoria": "plumeros",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 113,
+      "nombre": "Pala con mango",
+      "descripcion": "Pala plastica con mango fijo para residuos domésticos.",
+      "precio": 25500,
+      "imagen": "./imagen/palas/pala_mango1.jpeg",
+      "categoria": "palas",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 114,
+      "nombre": "Pala mediana",
+      "descripcion": "Pala plasticas reforzadas para residuos domésticos.",
+      "precio": 10500,
+      "imagen": "./imagen/palas/pala_mediana1.jpeg",
+      "categoria": "palas",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 115,
+      "nombre": "Pala con goma",
+      "descripcion": "Palas plasticas con borde de goma.",
+      "precio": 17500,
+      "imagen": "./imagen/palas/pala_con_goma.jpeg",
+      "categoria": "palas",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 116,
+      "nombre": "Pala metalica",
+      "descripcion": "Pala de chapa a rosca con cabo.",
+      "precio": 18000,
+      "imagen": "./imagen/palas/pala_chapa2.jpg",
+      "categoria": "palas",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 117,
+      "nombre": "Balde con escurridor",
+      "descripcion": "Balde ovalado de 16 lts con escurridor para lampazo.",
+      "precio": 6800,
+      "imagen": "./imagen/varios/balde_escurridor.jpeg",
+      "categoria": "varios",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 118,
+      "nombre": "Lampazo mediano",
+      "descripcion": "Lampazo mediano de pabilo.",
+      "precio": 19000,
+      "imagen": "./imagen/varios/lampazo.jpeg",
+      "categoria": "varios",
+      "unidades": "x 6 unidad",
+      "oferta": false
+    },
+    {
+      "id": 119,
+      "nombre": "Lampazo grande",
+      "descripcion": "Lampazo de pabilo grande.",
+      "precio": 27000,
+      "imagen": "./imagen/varios/lampazo.jpeg",
+      "categoria": "varios",
+      "unidades": "x 6 unidades",
+      "oferta": false
+    },
+    {
+      "id": 120,
+      "nombre": "Guantes Jorgito",
+      "descripcion": "Guantes domesticos de latex reforzados y afelpados.",
+      "precio": 26500,
+      "imagen": "./imagen/varios/guantes_jorgito.jpg",
+      "categoria": "varios",
+      "unidades": "X12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 121,
+      "nombre": "Guantes Steff",
+      "descripcion": "Guantes domesticos de latex afelpados.",
+      "precio": 17500,
+      "imagen": "./imagen/varios/guantes_steff.jpg",
+      "categoria": "varios",
+      "unidades": "x 12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 122,
+      "nombre": "Gatillos",
+      "descripcion": "Valvula a gatillo de pulverizador .",
+      "precio": 9000,
+      "imagen": "./imagen/varios/gatillos.jpeg",
+      "categoria": "varios",
+      "unidades": "x12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 123,
+      "nombre": "Palmeta matamoscas",
+      "descripcion": "palmeta plastica matamoscas.",
+      "precio": 4000,
+      "imagen": "./imagen/varios/palmeta.png",
+      "categoria": "varios",
+      "unidades": "x 12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 124,
+      "nombre": "Broches plasticos",
+      "descripcion": "Broches plasticos reforzados para ropa.",
+      "precio": 8500,
+      "imagen": "./imagen/varios/broches.jpg",
+      "categoria": "varios",
+      "unidades": "x 12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 125,
+      "nombre": "Antorchitas",
+      "descripcion": "Velitas para encender horno, calefon, estufas, etc.",
+      "precio": 11000,
+      "imagen": "./imagen/varios/antorchitas.webp",
+      "categoria": "varios",
+      "unidades": "x 24 unidades",
+      "oferta": false
+    },
+    {
+      "id": 126,
+      "nombre": "Filtro de cafe",
+      "descripcion": "Filtro de tela para cafe.",
+      "precio": 13000,
+      "imagen": "./imagen/varios/filtro_cafe.jpg",
+      "categoria": "varios",
+      "unidades": "x 12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 127,
+      "nombre": "Hisopo en pote",
+      "descripcion": "Pote de hisopos Qsoft x 100 unidades.",
+      "precio": 2100,
+      "imagen": "./imagen/varios/hisopo_pote.webp",
+      "categoria": "varios",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 128,
+      "nombre": "Hisopo en cajita",
+      "descripcion": "Caja de hisopos Qsoft x 75 unidades.",
+      "precio": 1800,
+      "imagen": "./imagen/varios/hisopo_caja.webp",
+      "categoria": "varios",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 129,
+      "nombre": "Anilina",
+      "descripcion": "Anilina YaColor x 50 grs colores negro y azul marino.",
+      "precio": 1500,
+      "imagen": "./imagen/varios/anilina.webp",
+      "categoria": "varios",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 130,
+      "nombre": "Filtro purificador",
+      "descripcion": "Filtro para extractor de aire tipo spar.",
+      "precio": 12000,
+      "imagen": "./imagen/varios/filtro_spar.png",
+      "categoria": "varios",
+      "unidades": "x 12 unidades",
+      "oferta": false
+    },
+    {
+      "id": 131,
+      "nombre": "Cortina de baño",
+      "descripcion": "Cortina de baño vinilica, con protector y ganchos 180 x 180 cm.",
+      "precio": 5000,
+      "imagen": "./imagen/varios/cortinas.jpg",
+      "categoria": "varios",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 132,
+      "nombre": "Protector",
+      "descripcion": "Protector vinilico de cortina de baño 180 x 180 cm.",
+      "precio": 2800,
+      "imagen": "./imagen/varios/protector.jpg",
+      "categoria": "varios",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 133,
+      "nombre": "Mantel",
+      "descripcion": "Mantel de vinilo 160 x 180 cm.",
+      "precio": 3000,
+      "imagen": "./imagen/varios/mantel.png",
+      "categoria": "varios",
+      "unidades": "x 6 unidad",
+      "oferta": false
+    },
+    {
+      "id": 134,
+      "nombre": "Cortina de tiras",
+      "descripcion": "Cortina de tiras doble reforzada.",
+      "precio": 6000,
+      "imagen": "./imagen/varios/cortina de tiras.webp",
+      "categoria": "varios",
+      "unidades": "x unidad",
+      "oferta": false
+    },
+    {
+      "id": 135,
+      "nombre": "Azufre Gonzalito",
+      "descripcion": "Azufre en caja de 20 cajitas de 5 unidades.",
+      "precio": 17500,
+      "imagen": "./imagen/varios/azufre.webp",
+      "categoria": "varios",
+      "unidades": "x 20 unidad",
+      "oferta": false
+    }
+  ]
+}
