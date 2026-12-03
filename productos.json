@@ -4,7 +4,7 @@
       "id": 1,
       "nombre": "Rejilla doble de cocina",
       "descripcion": "Rejilla para limpieza general, resistente y duradera.",
-      "precio": 7500,
+      "precio": 9000,
       "imagen": "./imagen/textil/rejilla_cocina.png",
       "categoria": "rejillas-panos",
       "unidades": "x12 unidades",
@@ -524,7 +524,7 @@
       "id": 53,
       "nombre": "Secador duo 35",
       "descripcion": "Secador plastico con doble goma ",
-      "precio":26500,
+      "precio": 26500,
       "imagen": "./imagen/secadores/secador_doblegoma35.jpg",
       "categoria": "secadores-sopapas",
       "unidades": "x12 unidades",
@@ -730,7 +730,7 @@
       "unidades": "x4 unidades",
       "oferta": false
     },
-     {
+    {
       "id": 74,
       "nombre": "Esponja dorada chica",
       "descripcion": "Esponja de bronce de 10 g",
@@ -780,7 +780,7 @@
       "unidades": "x12 unidades",
       "oferta": false
     },
-     {
+    {
       "id": 79,
       "nombre": "Estropajo profesional",
       "descripcion": "Estropajo de acero de 70g apto gastronomico",
@@ -830,7 +830,7 @@
       "unidades": "x unidad",
       "oferta": false
     },
-     {
+    {
       "id": 84,
       "nombre": "Esponja vegetal",
       "descripcion": "Esponja de baño vegetal de 27cm",
