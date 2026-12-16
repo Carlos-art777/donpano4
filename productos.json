@@ -74,7 +74,7 @@
       "id": 8,
       "nombre": "Repasador de Toalla",
       "descripcion": "Repasador de algodon tipo toalla 42x60 cm aprox.",
-      "precio": 26500,
+      "precio": 30000,
       "imagen": "./imagen/textil/repasador_toalla.jpg",
       "categoria": "rejillas-panos",
       "unidades": "x12 unidades",
