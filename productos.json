@@ -274,7 +274,7 @@
       "id": 28,
       "nombre": "Escoba rustica",
       "descripcion": "Escoba con cerdas resistentes para exterior.",
-      "precio": 3200,
+      "precio": 3800,
       "imagen": "./imagen/cepilleria/escoba_rustica.jpeg",
       "categoria": "escobas-cepillos",
       "unidades": "x unidad",
