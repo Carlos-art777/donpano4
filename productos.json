@@ -344,7 +344,7 @@
       "id": 35,
       "nombre": "Cepillo lava-coche",
       "descripcion": "Cepillo ergonomico de fibra suave para automovil",
-      "precio": 3000,
+      "precio": 320,
       "imagen": "./imagen/cepilleria/cepillo_lavacoche.jpg",
       "categoria": "escobas-cepillos",
       "unidades": "unidad",
