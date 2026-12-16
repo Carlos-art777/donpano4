@@ -294,7 +294,7 @@
       "id": 30,
       "nombre": "Escoba curva",
       "descripcion": "Escoba con cerdas resistentes para exterior.",
-      "precio": 3500,
+      "precio": 4000,
       "imagen": "./imagen/cepilleria/escoba_curva.png",
       "categoria": "escobas-cepillos",
       "unidades": "unidad",
