@@ -304,7 +304,7 @@
       "id": 31,
       "nombre": "Escoba angular",
       "descripcion": "Escoba de fibra ideal para zonas estrechas",
-      "precio": 4000,
+      "precio": 5000,
       "imagen": "./imagen/cepilleria/escoba_angular.png",
       "categoria": "escobas-cepillos",
       "unidades": "unidad",
