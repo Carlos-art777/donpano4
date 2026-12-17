@@ -414,7 +414,7 @@
       "id": 42,
       "nombre": "Cepillo para uñas",
       "descripcion": "Cepillo de uñas simple con mango",
-      "precio": 6500,
+      "precio": 7500,
       "imagen": "./imagen/cepilleria/cepillo_unas.png",
       "categoria": "escobas-cepillos",
       "unidades": "x 6 unidades",
