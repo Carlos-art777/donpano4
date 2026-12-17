@@ -1114,7 +1114,7 @@
       "id": 112,
       "nombre": "Plumero de lana",
       "descripcion": "Plumero para auto multicolor de lana",
-      "precio": 4500,
+      "precio": 5000,
       "imagen": "./imagen/plumeros/plumero_lana.png",
       "categoria": "plumeros",
       "unidades": "x unidad",
