@@ -1154,7 +1154,7 @@
       "id": 116,
       "nombre": "Pala metalica",
       "descripcion": "Pala de chapa a rosca con cabo.",
-      "precio": 18000,
+      "precio": 18500,
       "imagen": "./imagen/palas/pala_chapa2.jpg",
       "categoria": "palas",
       "unidades": "x unidad",
