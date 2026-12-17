@@ -1214,7 +1214,7 @@
       "id": 122,
       "nombre": "Gatillos",
       "descripcion": "Valvula a gatillo de pulverizador .",
-      "precio": 9000,
+      "precio": 10000,
       "imagen": "./imagen/varios/gatillos.jpeg",
       "categoria": "varios",
       "unidades": "x12 unidades",
