@@ -804,7 +804,7 @@
       "id": 81,
       "nombre": "Esponja baño chica",
       "descripcion": "Esponja de baño chica.",
-      "precio": 4500,
+      "precio": 5000,
       "imagen": "./imagen/esponjas/esponja_baño_chica.png",
       "categoria": "esponjas",
       "unidades": "x12 unidades",
