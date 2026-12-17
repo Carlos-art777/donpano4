@@ -484,7 +484,7 @@
       "id": 49,
       "nombre": "Limpiabombillas",
       "descripcion": "Cepillo ergonómico con cerdas suaves.",
-      "precio": 11000,
+      "precio": 15000,
       "imagen": "./imagen/cepilleria/limpiabombilla.webp",
       "categoria": "escobas-cepillos",
       "unidades": "unidad",
