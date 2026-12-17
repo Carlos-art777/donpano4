@@ -444,7 +444,7 @@
       "id": 45,
       "nombre": "Limpiaespalda triple",
       "descripcion": "Cepillo ergonómico con cerdas suaves.",
-      "precio": 3500,
+      "precio": 4000,
       "imagen": "./imagen/cepilleria/limpiaespalda_triple.png",
       "categoria": "escobas-cepillos",
       "unidades": "unidad",
