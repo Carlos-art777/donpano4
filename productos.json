@@ -814,7 +814,7 @@
       "id": 82,
       "nombre": "Esponja baño grande",
       "descripcion": "Esponja de baño grande",
-      "precio": 8800,
+      "precio": 9800,
       "imagen": "./imagen/esponjas/esponja_baño.webp",
       "categoria": "esponjas",
       "unidades": "x12 unidades",
