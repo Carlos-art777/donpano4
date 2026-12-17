@@ -604,7 +604,7 @@
       "id": 61,
       "nombre": "Secador rojo 50",
       "descripcion": "Secador de goma rojo reforzado con acero de 50 cm.",
-      "precio": 3800,
+      "precio": 4000,
       "imagen": "./imagen/secadores/secador_rojo_50.jpg",
       "categoria": "secadores-sopapas",
       "unidades": "x unidad",
