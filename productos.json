@@ -1084,7 +1084,7 @@
       "id": 109,
       "nombre": "Plumero chico",
       "descripcion": "Plumero de plumas naturales n° 24",
-      "precio": 12000,
+      "precio": 17000,
       "imagen": "./imagen/plumeros/plumero_chico.webp",
       "categoria": "plumeros",
       "unidades": "x unidad",
