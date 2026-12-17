@@ -354,7 +354,7 @@
       "id": 36,
       "nombre": "Cepillo lava-camion",
       "descripcion": "Cepillo lavaomnibus de fibras suaves y rosca a 45°.",
-      "precio": 5000,
+      "precio": 5600,
       "imagen": "./imagen/cepilleria/cepillo_lavaomnibus.jpg",
       "categoria": "escobas-cepillos",
       "unidades": "unidad",
