@@ -1094,7 +1094,7 @@
       "id": 110,
       "nombre": "Plumero mediano",
       "descripcion": "Plumero de plumas naturales n° 28",
-      "precio": 16000,
+      "precio": 20000,
       "imagen": "./imagen/plumeros/plumero_mediano.jpg",
       "categoria": "plumeros",
       "unidades": "x unidad",
