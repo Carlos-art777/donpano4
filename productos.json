@@ -954,7 +954,7 @@
       "id": 96,
       "nombre": "Cabo barrendero",
       "descripcion": "Cabo para escobillon barrendero con rosca.",
-      "precio": 2700,
+      "precio": 3000,
       "imagen": "./imagen/cepilleria/cabo_barrendero.jpg",
       "categoria": "cabos",
       "unidades": "x unidad",
