@@ -1104,7 +1104,7 @@
       "id": 111,
       "nombre": "Plumero grande",
       "descripcion": "Plumero de plumas naturales n° 34",
-      "precio": 21000,
+      "precio": 30000,
       "imagen": "./imagen/plumeros/plumero_grande.jpg",
       "categoria": "plumeros",
       "unidades": "x unidad",
